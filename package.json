@@ -1,0 +1,23 @@
+{
+  "name": "inshealthunderwriting",
+  "version": "1.0.0",
+  "description": "Install InsHealthunderwriting skill into a project (.agents/skills/InsHealthunderwriting).",
+  "license": "MIT",
+  "bin": {
+    "inshealthunderwriting": "bin/inshealthunderwriting.js"
+  },
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    ".gitignore",
+    "assets/**",
+    "references/**",
+    "scripts/**",
+    "bin/**"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
+

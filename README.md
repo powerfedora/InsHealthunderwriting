@@ -23,6 +23,28 @@
 
 ## 快速开始
 
+### 用 npx 安装到你的项目（推荐）
+
+在你的项目根目录执行（会安装到 `./.agents/skills/InsHealthunderwriting`）：
+
+```bash
+npx github:powerfedora/InsHealthunderwriting
+```
+
+指定安装目录（例如你已在某个 monorepo 子目录里）：
+
+```bash
+npx github:powerfedora/InsHealthunderwriting --dir .agents/skills/InsHealthunderwriting
+```
+
+如果目标目录已存在并希望覆盖：
+
+```bash
+npx github:powerfedora/InsHealthunderwriting --force
+```
+
+### 直接运行脚本生成报告
+
 生成示例报告：
 
 ```bash
